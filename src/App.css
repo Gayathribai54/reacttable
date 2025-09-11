@@ -1,0 +1,26 @@
+.table{
+    background-color: rgb(217, 219, 55);
+    color: blue;
+    border-radius: 10px;
+    margin: auto;
+    padding: auto;
+    width: 400px;
+    height: 400px;
+    padding-left: 20px;
+    font-style: oblique;
+    font-size: larger;
+    font-weight: 700;
+    box-sizing: border-box;
+    box-shadow: 7px -3px 7px yellow;
+    margin-bottom: 20px;
+}
+
+h1{
+    text-align: center;
+    margin-top: 100px;
+    color: rgb(25, 65, 138);
+    font-style: oblique;
+    font-weight: 600;
+    font-size: 100px;
+}
+
